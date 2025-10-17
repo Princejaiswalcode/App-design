@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CivicCOms Dashboard</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ffffff;
+    }
+    .cont{
+    max-width: 412px;
+    width:100%;
+    background-color: rgba(255, 255, 255, 0.3);
+    padding :0px;
+    align-items: center;
+    }
+    .header{
+      position: relative;
+      width: 412px;
+      height: 157px;
+      overflow: hidden;
+      object-fit: cover;
+      background-image: url(/images/header.jpg);
+      border-bottom-left-radius: 25px;
+      border-bottom-right-radius: 25px;
+    }
+    .header-content{
+      position: absolute;
+      top: 40px;
+      height: 24px;
+      width: 24px;
+      left: 35px;
+      right: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+    .search-bar{
+      display: flex;
+      align-items: center;
+      background: #D9D9D9;
+      margin: 0px 10px;
+      padding: 15px;
+      border-radius: 20px;
+    }
+    .search-bar i{
+      color: #1a1919;
+      margin-right: 8px;
+    }
+    .search-bar input{
+      border: none;
+      outline: none;
+      color: rgb(20, 20, 20);
+      background: transparent;
+      font-size: 14px;
+    }
+    .content{
+      padding: 20px;
+    }
+    .content h2{
+      margin-top: 20px;  
+      margin-bottom: 18px;
+      color: #0a58ca;
+      font-size: 18px;
+    }
+    .card{
+      display: flex;
+      background:#aea5a563;
+      color: #5B5858;
+      padding: 8px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+    }
+    .card img{
+      width: 120px;
+      border-radius: 20px;
+      padding: 1px;
+      height: 134px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-left: 15px;
+    }
+    .card-info h3{
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+    .card-info p{
+      font-size: 12px;
+      color: #555;
+      margin-bottom: 8px;
+    }
+    .card-info span{
+      font-size: 12px;
+      color: #666;
+    }
+    .card-info i{
+      margin-right: 5px;
+    }
+    .bottom-nav{
+      position: relative;
+      margin-top: 70px;
+      bottom: 1px;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background: #ffffff;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      border-top: 1px solid #ccc;
+    }
+    .bottom-nav a{
+      color: #333;
+      font-size: 26px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.3s;
+    }
+    .bottom-nav a.active{
+      color: #0a58ca;
+    }
+  </style>
+</head>
+<body>
+    <div class="cont">          
+        <header class="header">
+               <div class="header-content"><i class='bx bx-menu'></i> 
+                <div class="search-bar"><i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search">
+                    <i class='bx bx-microphone'></i> 
+                </div><i class='bx bx-bell'></i>
+            </div>
+        </header>
+        <main class="content">
+            <h2>Top Complaints</h2>
+            <div class="card">
+            <div class="card-info">
+                <h3>potholes on Ghodbunder Road</h3>
+                <p>poorly maintained roads with deep potholes cause accidents, vehicle damage, traffic delays, and high repair costs.</p>
+                <span><i class='bx bx-message-rounded'></i>133 Complaints</span>
+            </div>
+            <img src="/images/pothole.png" alt="potholes">
+            </div>
+
+            <div class="card">
+            <div class="card-info">
+                <h3>garbage pile up in M.G Chowk</h3>
+                <p>garbage piles left uncollected on streets create unhygienic surroundings, foul odor, and attract stray animals and insects.</p>
+                <span><i class='bx bx-message-rounded'></i>230 Complaints</span>
+            </div>
+            <img src="/images/garbage.jpg" alt="garbage">
+            </div>
+
+            <div class="card">
+            <div class="card-info">
+                <h3>waterlogging in Indira Nagar</h3>
+                <p>during heavy rains, poor drainage systems cause waterlogging that blocks roads, slows traffic, and makes commuting difficult.</p>
+                <span><i class='bx bx-message-rounded'></i>19 Complaints</span>
+            </div>
+            <img src="/images/waterlogging.png" alt="waterlogging">
+            </div>
+        </main>
+        <nav class="bottom-nav">
+            <a href="/html/dashboard.html" class="active"><i class='bx bx-home'></i></a>
+            <a href="/html/community.html"><i class='bx bx-group'></i></a>
+            <a href="/html/media.html"><i class='bx bx-plus-circle'></i></a>
+            <a href="/html/profile.html"><i class='bx bx-user'></i></a>
+        </nav>
+    </div>
+  <script>
+    const navLinks = document.querySelectorAll('.bottom-nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', function() {
+        navLinks.forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

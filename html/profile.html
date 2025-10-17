@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civic Dashboard - Profile</title>
+
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+      body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      }
+      .cont{
+      max-width: 432px;
+      width:100%;
+      background-color: rgba(255, 255, 255, 0.3);
+      padding :0px;
+      align-items: center;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      }
+      .header{
+      padding: 15px;
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      }
+      .header h2{
+      margin: 0;
+      }
+      .profile-card{
+      background: #E7EFFF;
+      margin: 20px;
+      width: 372px;
+      height: 188px;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      }
+      .profile-pic{
+        width: 130px;
+        height: 135px;
+        border-radius: 50%;
+        object-fit:cover;
+      }
+      .profile-card h3{
+        margin-top: 20px;
+        font-size: 16px;
+      }
+      .badges-section{
+        margin: 20px;
+      }
+      .badges-section h4{
+        margin-bottom: 10px;
+      }
+      .badges{
+        background: #d8c7f7;
+        border-radius: 12px;
+        padding: 15px;
+        display: flex;
+        justify-content: space-around;
+      }
+      .badges img{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .graph-section{
+        margin: 20px;
+      }
+      .graph-section h4{
+        margin-bottom: 10px;
+      }
+      .graph{
+        width: 100%;
+        border-radius: 12px;
+        background: #eef3ff;
+      }
+      .disable-btn{
+        margin: 20px;
+      }
+      .disable-btn button{
+        width: 100%;
+        padding: 14px;
+        background: #F29FA0;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+      .disable-btn button:hover{
+        background: #9b454d;
+      }
+      .bottom-nav{
+        position: relative;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: #fff;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border-top: 1px solid #ccc;
+        margin-top: 50px;
+      }
+      .bottom-nav a{
+        font-size: 26px;
+        color: #333;
+        text-decoration: none;
+      }
+      .bottom-nav a.active{
+        color: #0a58ca;
+      }
+  </style>
+</head>
+<body>
+  <div class="const">
+    <div class="header">
+      <i class='bx bx-menu'></i>
+      <h2>Profile</h2>
+      <i class='bx bx-bell'></i>
+    </div>
+
+    <div class="profile-card">
+      <img src="/images/profile.jpg" alt="Profile" class="profile-pic">
+      <h3>Anushree Sharma</h3>
+    </div>
+
+    <div class="badges-section">
+      <h4>Badges</h4>
+      <div class="badges">
+        <img src="/images/badge1.png" alt="Badge 1">
+        <img src="/images/badge2.png" alt="Badge 2">
+        <img src="/images/badge3.png" alt="Badge 3">
+        <img src="/images/badge4.png" alt="Badge 4">
+      </div>
+    </div>
+
+    <div class="graph-section">
+      <h4>Number of complaints Registered</h4>
+      <img src="/images/graph.png" alt="Graph" class="graph">
+    </div>
+
+    <div class="disable-btn">
+      <button><img src="/images/cancel.png" width="24px" height="24px"> Disable Account</button>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="/html/dashboard.html"><i class='bx bx-home'></i></a>
+      <a href="/html/community.html"><i class='bx bx-group'></i></a>
+      <a href="/html/media.html"><i class='bx bx-plus-circle'></i></a>
+      <a href="/html/profile.html" class="active"><i class='bx bx-user'></i></a>
+    </nav>
+  </div>
+</body>
+</html>
